@@ -1,16 +1,16 @@
 // =====================================================
-// 1. BLYNK CONFIG - WAJIB PALING ATAS! (Sebelum include apapun)
+// 1. BLYNK CONFIG 
 // =====================================================
-#define BLYNK_TEMPLATE_ID "TMPL6o6dV5vhc"
-#define BLYNK_TEMPLATE_NAME "DHT22"
-#define BLYNK_AUTH_TOKEN "vmXkd5fZMtFtRBl8XlgZSL9ciclpapaT"
+#define BLYNK_TEMPLATE_ID "TMPL6ymm1sOwm"
+#define BLYNK_TEMPLATE_NAME "Windtemp"
+#define BLYNK_AUTH_TOKEN "dEOg7I8L4bNd4f5oLWMPiv8l7o5UzszQ"
 #define BLYNK_PRINT Serial
 
 // =====================================================
 // 2. LIBRARY INCLUDES
 // =====================================================
 #include <WiFi.h>
-#include <BlynkSimpleEsp32.h>  // ← Sekarang aman! Defines sudah ada duluan
+#include <BlynkSimpleEsp32.h>  
 #include <DHT.h>
 
 // =====================================================
